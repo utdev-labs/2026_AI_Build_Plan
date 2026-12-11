@@ -87,6 +87,21 @@ flowchart TD
 
 The guardrail layer sits in front of the supervisor and also screens tool results, because text inside videos and reviews is untrusted input. Dashed lines show that tracing and evals cover every layer.
 
+## Big-screen (TV) experience
+
+![ShopTheFrame on a TV: pause, detect, explore, ask, compare, approve](assets/shopping-on-tv.gif)
+
+How the online journeys look on a TV, driven only by a remote (D-pad, OK, Back, Play, Mic). [Interactive mockup](https://claude.ai/artifact/WPFtG7ZNLZthdRNxGd63TG).
+
+1. **Pause**: OK or Play pauses the video. No frames leave the TV while you watch.
+2. **Detect**: the vision and catalog agents read the paused frame and pin hotspots on each fashion and tech item, with a tray of products along the top.
+3. **Explore**: left and right move between products; OK opens a panel with price, visual match score, options and actions. The panel opens on the side away from the item.
+4. **Ask**: the product Q&A agent offers suggested questions (or the mic for free speech) and answers only from the listing, spec sheet and reviews.
+5. **Compare**: the recommender agent shows a budget pick, closest match and premium option, each with its trade-off.
+6. **Approve**: the cart agent holds items, checks the spending limit and sends the approval to the phone. Payment details never touch the TV, and the video resumes where it paused.
+
+Products, prices and answers in the mockup are sample data.
+
 ## Module to component mapping
 
 Every module produces one component (C1 to C14) with a definition of done you can demo and measure.
