@@ -186,10 +186,11 @@ Two or three picks per module: one to learn the idea, one to build with. Course 
 
 ## Open questions and next steps
 
-- [ ] Product vertical: fashion and accessories (best public data, DeepFashion2 plus Marqo fashion models) or home and electronics?
-- [ ] Video source: your own recorded clips, Creative Commons videos (Pexels), or creator videos with permission. Scraping platform videos without rights is out of scope.
-- [ ] LLM provider: OpenAI to match course labs, Claude for routing and MCP practice, or both behind one interface.
-- [ ] Hours per week and start date, so the weekly outline becomes a day-by-day plan.
-- [ ] GPU access: local GPU, Colab, or a rented instance for detector fine-tuning and batch processing.
+- Product verticals: fashion and tech, decided Dec 11, 2026.
+- Video source: YouTube, limited to your own uploads, Creative Commons videos or creator permission.
+- LLM provider: Claude only (Haiku 5.5 for extraction, Sonnet 5.5 for agents, Opus 5.5 for planning and judging).
+- Time: 2 hours a day, 10 hours a week, starting Mon Dec 14, 2026.
 
-Next step: turn the 14-week outline into daily tasks, starting with Week 1 (C0 and C1).
+* [ ] GPU access for the optional detector fine-tune: Colab or a rented instance.
+
+The day-by-day schedule is in the ShopTheFrame 14-week build plan (https://claude.ai/artifact/EsHpPhXVaaEQ9yvQ4m4iNs).
